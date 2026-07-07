@@ -1,7 +1,7 @@
 # AetherOps: Operations Cockpit Dashboard
 
 ### Submission for Frontend Take-Home Assignment (Q2) ⋅ Potens Internship 2026
-**Candidate:** Mohammad Ali  
+**Candidate:** Mohammad Ali Aejaz Shaikh  
 **GitHub Profile:** [Mohammad-Ali-S](https://github.com/Mohammad-Ali-S)  
 **Role:** Frontend Developer  
 **Status:** Completed, Integrated, and Verified
